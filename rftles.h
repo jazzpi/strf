@@ -8,13 +8,13 @@ extern "C" {
 #endif
 
 typedef struct tle {
-    orbit_t orbit;
-    char *name;
+  orbit_t orbit;
+  char *name;
 } tle_t;
 
 typedef struct tle_array {
-    long number_of_elements;
-    tle_t *tles;
+  long number_of_elements;
+  tle_t *tles;
 } tle_array_t;
 
 tle_array_t *load_tles(char *tlefile);

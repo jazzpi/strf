@@ -7,7 +7,7 @@ extern "C" {
 
 typedef struct site {
   int id;
-  double lat,lng;
+  double lat, lng;
   float alt;
   char observer[64];
 } site_t;
